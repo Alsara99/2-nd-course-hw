@@ -13,13 +13,16 @@ input, button, a, select {
   padding: 0;
 }
 
+.center {
+    padding-left: calc(50% - 600px);
+    padding-right: calc(50% - 600px);
+}
+
 .top{
     background-image: url("img/top_bg.png");
     background-repeat: no-repeat;
     background-size: cover;
     padding-top: 196px;
-    padding-right: 551px;
-    padding-left: 120px;
     padding-bottom: 120px;
     &__title{
         font-size: 64px;
@@ -30,6 +33,7 @@ input, button, a, select {
         padding-bottom: 48px;
     }
     &__button{
+        display: block;
         background: #202027;
         border: 1px solid #202027;
         box-sizing: border-box;
@@ -37,6 +41,7 @@ input, button, a, select {
         color: white;
         width: 247px;
         height: 66px;
+        text-align: center;
         font-size: 24px;
         font-weight: 600;
         padding: 16px 65px 16px 65px;
@@ -54,8 +59,6 @@ input, button, a, select {
     background-size: cover;
     color: white;
     padding-top: 94px;
-    padding-left: 120px;
-    padding-right: 120px;
     padding-bottom: 50px;
     &__title{
         font-size: 64px;
@@ -119,7 +122,8 @@ input, button, a, select {
     background-repeat: no-repeat;
     background-size: cover;
     color: white;
-    padding: 46px 121px 144px 119px;
+    padding-top: 46px;
+    padding-bottom: 119px;
     gap: 50px;
     &__title {
         font-size: 64px;
@@ -151,16 +155,17 @@ input, button, a, select {
     &__title {
         font-size: 48px;
         color: #202027;
-        padding-top: 48px;
     }
     &__button {
+        display: block;
         background: #202027;
         border: 1px solid #202027;
         box-sizing: border-box;
         border-radius: 60px;
         color: white;
+        text-align: center;
         width: 247px;
-        height: 66px;
+        height: 66px; 
         font-weight: 600;
         padding: 16px 65px 16px 65px;
         text-decoration: none;
@@ -171,9 +176,14 @@ input, button, a, select {
         }
     }
     &__info {
+        padding-top: 48px;
         padding-left: 48px;
         padding-right: 48px;
     }
+}
+
+.reverse{
+    flex-direction: row-reverse;
 }
 
 .footer {
@@ -181,7 +191,8 @@ input, button, a, select {
     background-repeat: no-repeat;
     background-size: cover;
     text-align: center;
-    padding: 60px 0 60px 0;
+    padding-top: 60px;
+    padding-bottom: 60px;
     font-weight: 600;
     font-size: 24px;
 }
