@@ -1,10 +1,15 @@
 @media (max-width: 767px) {
+    .center {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
     .top{
         display: flex;
         flex-direction: column;
         align-items: center;
         background-image: url(img/mobile_top_bg.png);
-        padding: 147px 16px 182px 17px;
+        padding-top:147px;
+        padding-bottom: 182px;
         &__title {
             padding: 0 40.5px 0 40.5px;
             text-align: center;
@@ -16,29 +21,58 @@
             font-size: 16px;
         }
         &__button{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        background: #202027;
-        border: 1px solid #202027;
-        box-sizing: border-box;
-        border-radius: 60px;
-        color: white;
-        width: 285px;
-        height: 55px;
-        font-weight: 600;
-        font-size: 16px;
-        padding: 16px 65px 16px 65px;
-        text-decoration: none;
-        transition: 0.7s all;
-        &:hover{
-            background:#202027;
-            color: white;
+            font-size: 16px;
+            width: auto;
+            height: auto;
+            &:hover{
+                color:white;
+                background: #202027;
+            }
         }
-    }
     }
     .about{
         display: none;
+    }
+    .mini-games {
+        padding-top: 48px;
+        padding-bottom: 10px;
+        gap: 48px;
+        &__title {
+            font-size: 40px;
+        }
+        &__content{
+            gap: 24px;
+            flex-direction: column;
+        }
+    }
+    .mini-game {
+        flex-direction: column;
+        &__info {
+            padding: 29px 29px 36.7px 29px;
+        }
+        &__image{
+            width: auto;
+            height: auto;
+        }
+        &__title{
+            font-size: 32px;
+        }
+        &__description{
+            font-size: 16px;
+        }
+        &__button{
+            font-size: 16px;
+            width: auto;
+            height: auto;
+            &:hover{
+                color:white;
+                background: #202027;
+                }
+        }
+    }
+    .footer {
+        padding-top: 40px;
+        padding-bottom: 40px;
+        font-size: 16px;
     }
 }

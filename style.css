@@ -11,13 +11,16 @@ input, button, a, select {
   padding: 0;
 }
 
+.center {
+  padding-left: calc(50% - 600px);
+  padding-right: calc(50% - 600px);
+}
+
 .top {
   background-image: url("img/top_bg.png");
   background-repeat: no-repeat;
   background-size: cover;
   padding-top: 196px;
-  padding-right: 551px;
-  padding-left: 120px;
   padding-bottom: 120px;
 }
 .top__title {
@@ -29,6 +32,7 @@ input, button, a, select {
   padding-bottom: 48px;
 }
 .top__button {
+  display: block;
   background: #202027;
   border: 1px solid #202027;
   box-sizing: border-box;
@@ -36,6 +40,7 @@ input, button, a, select {
   color: white;
   width: 247px;
   height: 66px;
+  text-align: center;
   font-size: 24px;
   font-weight: 600;
   padding: 16px 65px 16px 65px;
@@ -53,8 +58,6 @@ input, button, a, select {
   background-size: cover;
   color: white;
   padding-top: 94px;
-  padding-left: 120px;
-  padding-right: 120px;
   padding-bottom: 50px;
 }
 .about__title {
@@ -120,7 +123,8 @@ input, button, a, select {
   background-repeat: no-repeat;
   background-size: cover;
   color: white;
-  padding: 46px 121px 144px 119px;
+  padding-top: 46px;
+  padding-bottom: 119px;
   gap: 50px;
 }
 .mini-games__title {
@@ -154,14 +158,15 @@ input, button, a, select {
 .mini-game__title {
   font-size: 48px;
   color: #202027;
-  padding-top: 48px;
 }
 .mini-game__button {
+  display: block;
   background: #202027;
   border: 1px solid #202027;
   box-sizing: border-box;
   border-radius: 60px;
   color: white;
+  text-align: center;
   width: 247px;
   height: 66px;
   font-weight: 600;
@@ -174,8 +179,13 @@ input, button, a, select {
   background: white;
 }
 .mini-game__info {
+  padding-top: 48px;
   padding-left: 48px;
   padding-right: 48px;
+}
+
+.reverse {
+  flex-direction: row-reverse;
 }
 
 .footer {
@@ -183,18 +193,24 @@ input, button, a, select {
   background-repeat: no-repeat;
   background-size: cover;
   text-align: center;
-  padding: 60px 0 60px 0;
+  padding-top: 60px;
+  padding-bottom: 60px;
   font-weight: 600;
   font-size: 24px;
 }
 
 @media (max-width: 767px) {
+  .center {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
   .top {
     display: flex;
     flex-direction: column;
     align-items: center;
     background-image: url(img/mobile_top_bg.png);
-    padding: 147px 16px 182px 17px;
+    padding-top: 147px;
+    padding-bottom: 182px;
   }
   .top__title {
     padding: 0 40.5px 0 40.5px;
@@ -207,28 +223,57 @@ input, button, a, select {
     font-size: 16px;
   }
   .top__button {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    background: #202027;
-    border: 1px solid #202027;
-    box-sizing: border-box;
-    border-radius: 60px;
-    color: white;
-    width: 285px;
-    height: 55px;
-    font-weight: 600;
     font-size: 16px;
-    padding: 16px 65px 16px 65px;
-    text-decoration: none;
-    transition: 0.7s all;
+    width: auto;
+    height: auto;
   }
   .top__button:hover {
-    background: #202027;
     color: white;
+    background: #202027;
   }
   .about {
     display: none;
+  }
+  .mini-games {
+    padding-top: 48px;
+    padding-bottom: 10px;
+    gap: 48px;
+  }
+  .mini-games__title {
+    font-size: 40px;
+  }
+  .mini-games__content {
+    gap: 24px;
+    flex-direction: column;
+  }
+  .mini-game {
+    flex-direction: column;
+  }
+  .mini-game__info {
+    padding: 29px 29px 36.7px 29px;
+  }
+  .mini-game__image {
+    width: auto;
+    height: auto;
+  }
+  .mini-game__title {
+    font-size: 32px;
+  }
+  .mini-game__description {
+    font-size: 16px;
+  }
+  .mini-game__button {
+    font-size: 16px;
+    width: auto;
+    height: auto;
+  }
+  .mini-game__button:hover {
+    color: white;
+    background: #202027;
+  }
+  .footer {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    font-size: 16px;
   }
 }/*# sourceMappingURL=style.css.map */
