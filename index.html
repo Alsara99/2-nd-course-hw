@@ -10,7 +10,36 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script>
+        function quiz(){
+            score = 0
 
+            const quiz = [
+                {
+                    question: "Какой цвет небо?",
+                    options: ["1. Красный", "2. Синий", "3. Зеленый"],
+                    correctAnswer: 2 // номер правильного ответа
+                },
+                {
+                    question: "Сколько дней в неделе?",
+                    options: ["1. Шесть", "2. Семь", "3. Восемь"],
+                    correctAnswer: 2
+                },
+                {
+                    question: "Сколько у человека пальцев на одной руке?",
+                    options: ["1. Четыре", "2. Пять", "3. Шесть"],
+                    correctAnswer: 2
+                }
+            ];
+
+            for (let i = 0; i < quiz.length; i++){
+                userChoice = prompt(`Вопрос: ${quiz[i].question} Варианты ответов: ${quiz[i].options}. Введите правильный вариант ответа: `);
+                if (userChoice == quiz[i].correctAnswer) score++;
+            }
+
+            alert(`Ваш счёт по итогу нашей викторины: ${score}`);
+        }
+    </script>
 </head>
 <body>
     <section class="top center">
@@ -100,7 +129,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Простая<br>викторина</h1>
                     <p class="mini-game__description">Отвечай на вопросы викторины с вариантами ответов.</p>
-                    <a href="#" class="mini-game__button">Играть!</a>
+                    <a href="#" onclick="quiz()" class="mini-game__button">Играть!</a>
                 </div>
             </div>
             <div id="game6" class="mini-game">
