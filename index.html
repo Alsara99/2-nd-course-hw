@@ -121,7 +121,14 @@
                 alert("Вы точно уверены что ввели правильно?")
             }
         }
-        
+
+        // Рандомный цвет
+        function randomColor() {
+            const colors = ['white', 'black', 'orange', 'green', 'blue', 'red', 'purple', 'pink'];
+            let index = Math.floor(Math.random() * 7);
+            const block = document.getElementById('mini-games');
+            block.style.background = colors[index];
+        }
     </script>
 </head>
 <body>
@@ -172,7 +179,7 @@
             </div>
         </div>
     </section>
-    <section class="mini-games center">
+    <section id="mini-games" class="mini-games center">
         <h1 class="mini-games__title">Мини-игры</h1>
         <div class="mini-games__content">
             <div id="game1" class="mini-game reverse">
@@ -180,7 +187,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Угадай число</h1>
                     <p class="mini-game__description">Попробуй угадать случайное число от 1 до 100.</p>
-                    <a href="#" onclick="guessNumber()" class="mini-game__button">Играть!</a>
+                    <a onclick="guessNumber()" class="mini-game__button">Играть!</a>
                 </div>
             </div>
             <div id="game2" class="mini-game">
@@ -188,7 +195,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Простая<br>арифметика</h1>
                     <p class="mini-game__description">Попробуй решить простые арифметические задачи.</p>
-                    <a href="#" onclick="math()" class="mini-game__button">Играть!</a>
+                    <a onclick="math()" class="mini-game__button">Играть!</a>
                 </div>
             </div>
             <div id="game3" class="mini-game reverse">
@@ -196,7 +203,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Переверни текст</h1>
                     <p class="mini-game__description">Попробуй ввести текст, который будет перевернут.</p>
-                    <a href="#" onclick="palindrom()" class="mini-game__button">Играть!</a>
+                    <a onclick="palindrom()" class="mini-game__button">Играть!</a>
                 </div>
             </div>
             <div id="game4" class="mini-game">
@@ -204,7 +211,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Камень,<br>ножницы,<br>бумага</h1>
                     <p class="mini-game__description">Сыграй в популярную игру против компьютера.</p>
-                    <a href="#" onclick="cyefa()" class="mini-game__button">Играть!</a>
+                    <a onclick="cyefa()" class="mini-game__button">Играть!</a>
                 </div>
             </div>
             <div id="game5" class="mini-game reverse">
@@ -212,7 +219,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Простая<br>викторина</h1>
                     <p class="mini-game__description">Отвечай на вопросы викторины с вариантами ответов.</p>
-                    <a href="#" onclick="quiz()" class="mini-game__button">Играть!</a>
+                    <a onclick="quiz()" class="mini-game__button">Играть!</a>
                 </div>
             </div>
             <div id="game6" class="mini-game">
@@ -220,7 +227,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Генератор<br>случайных<br>цветов</h1>
                     <p class="mini-game__description">Игра, в которой при клике на кнопку фон страницы меняется на случайный.</p>
-                    <a href="#" class="mini-game__button">Играть!</a>
+                    <a onclick="randomColor()" id="button" class="mini-game__button">Играть!</a>
                 </div>
             </div>
         </div>
