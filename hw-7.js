@@ -4,15 +4,9 @@ a = 'js'.toUpperCase();
 //Задание 2
 function newArray(arr, str) {
     newArr = [];
-    state = false;
 
     for (let el in arr) {
-        if (state == false) {
-            if (arr[el].toLowerCase().includes(str.toLowerCase())) {
-                state = true;
-                newArr.push(arr[el]);
-            }
-        } else {
+        if (arr[el].toLowerCase().includes(str.toLowerCase())) {
             newArr.push(arr[el]);
         }
     }
@@ -27,6 +21,9 @@ console.log(Math.ceil(num));
 console.log(Math.round(num));
 
 //Задание 4
+arr = [52, 53, 49, 77, 21, 32];
+console.log(Math.min(arr))
+console.log(Math.max(arr))
 
 //Задание 5
 function randomNum() {
@@ -89,5 +86,5 @@ function date(obj) {
     " " + obj.getFullYear() + 
     " - это " + days[obj.getDay()].toLowerCase() + ". Время: " + obj.toLocaleTimeString('ru-RU', options); 
     
-    console.log(fullDate); 
+    return fullDate;
 }
