@@ -11,8 +11,55 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <script>
-        function quiz(){
-            score = 0
+        //Угадай число
+        function guessNumber() {
+            let number = Math.floor(Math.random() * 100);
+            let userNumber = prompt("Попробуйте угадать число от 1 до 100. Ваш вариант: ");
+            while (userNumber != number){
+                if (userNumber < number){
+                    userNumber = prompt("Загаданное число больше. Ваш вариант: ");
+                } else if (userNumber > number){
+                    userNumber = prompt("Загаданное число меньше. Ваш вариант: ");
+                }
+            }
+            alert("Поздравляем, вы угадали число!");
+        }
+
+        // Простая арифметика
+        function math() {
+            let number1 = Math.floor(Math.random() * 100);
+            let number2 = Math.floor(Math.random() * 100);
+            let number3 = Math.floor(Math.random() * 3);
+            signs = ['+', '-', '/', '*'];
+            sign = signs[number3];
+            result = 0;
+            if (sign == '+') {
+                result = number1 + number2
+            } else if (sign == '-') {
+                result = number1 - number2
+            } else if (sign == '/') {
+                result = number1 / number2
+            } else if (sign == '*') {
+                result = number1 * number2
+            }
+            userAnswer = prompt(`Задача: ${number1} ${sign} ${number2}
+            Введите ответ: `);
+            if (userAnswer == result) {
+                alert("Ответ правильный.")
+            } else {
+                alert("Ответ неправильный.")
+            }
+        }
+
+        // Переверни текст
+        function palindrom() {
+            let userText = prompt("Введите текст, который хотите первернуть: ");
+            alert(userText.split('').reverse().join(''));
+        }
+
+        // Викторина
+        function quiz() {
+            let score = 0
 
             const quiz = [
                 {
@@ -33,12 +80,15 @@
             ];
 
             for (let i = 0; i < quiz.length; i++){
-                userChoice = prompt(`Вопрос: ${quiz[i].question} Варианты ответов: ${quiz[i].options}. Введите правильный вариант ответа: `);
+                userChoice = prompt(`Вопрос: ${quiz[i].question} 
+                    Варианты ответов: ${quiz[i].options}. 
+                    Введите правильный вариант ответа: `);
                 if (userChoice == quiz[i].correctAnswer) score++;
             }
 
             alert(`Ваш счёт по итогу нашей викторины: ${score}`);
         }
+        // 
     </script>
 </head>
 <body>
@@ -97,7 +147,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Угадай число</h1>
                     <p class="mini-game__description">Попробуй угадать случайное число от 1 до 100.</p>
-                    <a href="#" class="mini-game__button">Играть!</a>
+                    <a href="#" onclick="guessNumber()" class="mini-game__button">Играть!</a>
                 </div>
             </div>
             <div id="game2" class="mini-game">
@@ -105,7 +155,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Простая<br>арифметика</h1>
                     <p class="mini-game__description">Попробуй решить простые арифметические задачи.</p>
-                    <a href="#" class="mini-game__button">Играть!</a>
+                    <a href="#" onclick="math()" class="mini-game__button">Играть!</a>
                 </div>
             </div>
             <div id="game3" class="mini-game reverse">
@@ -113,7 +163,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Переверни текст</h1>
                     <p class="mini-game__description">Попробуй ввести текст, который будет перевернут.</p>
-                    <a href="#" class="mini-game__button">Играть!</a>
+                    <a href="#" onclick="palindrom()" class="mini-game__button">Играть!</a>
                 </div>
             </div>
             <div id="game4" class="mini-game">
