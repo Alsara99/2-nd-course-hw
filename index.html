@@ -29,7 +29,7 @@
         function math() {
             let number1 = Math.floor(Math.random() * 100);
             let number2 = Math.floor(Math.random() * 100);
-            let number3 = Math.floor(Math.random() * 3);
+            let number3 = Math.floor(Math.random() * 4);
             signs = ['+', '-', '/', '*'];
             sign = signs[number3];
             result = 0;
@@ -65,7 +65,7 @@
                 {
                     question: "Какой цвет небо?",
                     options: ["1. Красный", "2. Синий", "3. Зеленый"],
-                    correctAnswer: 2 // номер правильного ответа
+                    correctAnswer: 2 
                 },
                 {
                     question: "Сколько дней в неделе?",
@@ -88,7 +88,40 @@
 
             alert(`Ваш счёт по итогу нашей викторины: ${score}`);
         }
-        // 
+        // Цу-Е-Фа
+        function cyefa() {
+            options = ["камень", "ножницы", "бумага"];
+            userOption = prompt("Выберите(камень, ножницы, бумага): ");
+            option = options[Math.floor(Math.random() * 3)];
+            if (userOption.toLowerCase() == "камень") {
+                if (option == "камень") {
+                    alert("Ничья, компьютер выбрал камень!");
+                } else if (option == "ножницы") {
+                    alert("Победа, компьютер выбрал ножницы!");
+                } else {
+                    alert("Поражение, компьютер выбрал бумагу!");
+                }
+            } else if (userOption.toLowerCase() == "бумага") {
+                if (option == "камень") {
+                    alert("Победа, компьютер выбрал камень!");
+                } else if (option == "ножницы") {
+                    alert("Поражение, компьютер выбрал ножницы!");
+                } else {
+                    alert("Ничья, компьютер выбрал бумагу!");
+                }
+            } else if (userOption.toLowerCase() == "ножницы") {
+                if (option == "камень") {
+                    alert("Поражение, компьютер выбрал камень!");
+                } else if (option == "ножницы") {
+                    alert("Ничья, компьютер выбрал ножницы!");
+                } else {
+                    alert("Победа, компьютер выбрал бумагу!");
+                }
+            } else {
+                alert("Вы точно уверены что ввели правильно?")
+            }
+        }
+        
     </script>
 </head>
 <body>
@@ -171,7 +204,7 @@
                 <div class="mini-game__info">
                     <h1 class="mini-game__title">Камень,<br>ножницы,<br>бумага</h1>
                     <p class="mini-game__description">Сыграй в популярную игру против компьютера.</p>
-                    <a href="#" class="mini-game__button">Играть!</a>
+                    <a href="#" onclick="cyefa()" class="mini-game__button">Играть!</a>
                 </div>
             </div>
             <div id="game5" class="mini-game reverse">
